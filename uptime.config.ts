@@ -54,9 +54,9 @@ const workerConfig = {
       // `method` should be `TCP_PING` for tcp monitors
       method: 'GET',
       // `target` should be `host:port` for tcp monitors
-      target: 'https://hostserv-kkffv.hf.space/',
+      target: 'https://xxxxxxxxxxio-testff5.hf.space',
       tooltip: 'My production server monitor',
-      statusPageLink: 'https://hostserv-kkffv.hf.space/',
+      statusPageLink: 'https://xxxxxxxxxxio-testff5.hf.space',
       timeout: 10000,
     },
   ],
