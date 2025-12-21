@@ -43,7 +43,7 @@ const workerConfig = {
       // `method` should be `TCP_PING` for tcp monitors
       method: 'GET',
       // `target` should be `host:port` for tcp monitors
-      target: 'https://hostserv-xxxx.hf.space/',
+      target: 'https://hostserv-xxxx.hf.space',
       tooltip: 'My production server monitor',
       statusPageLink: 'https://hostserv-xxxx.hf.space/',
       timeout: 10000,
@@ -54,9 +54,9 @@ const workerConfig = {
       // `method` should be `TCP_PING` for tcp monitors
       method: 'GET',
       // `target` should be `host:port` for tcp monitors
-      target: 'https://prpykjjl-pounztov.hf.space/vnc.html',
+      target: 'https://xxxxio0-v3n1a0n2.hf.space',
       tooltip: 'My production server monitor',
-      statusPageLink: 'https://prpykjjl-pounztov.hf.space/vnc.html',
+      statusPageLink: 'https://xxxxio0-v3n1a0n2.hf.space',
       timeout: 10000,
     },
   ],
