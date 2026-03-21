@@ -27,36 +27,14 @@ const workerConfig = {
       timeout: 10000,
     },
     {
-      id: 'linuxserver',
-      name: 'linuxserver/firefox',
+      id: 'cf监控面板',
+      name: 'cf监控面板',
       // `method` should be `TCP_PING` for tcp monitors
       method: 'GET',
       // `target` should be `host:port` for tcp monitors
-      target: 'https://xxxxxxxxxxio-linuxserver.hf.space/',
+      target: 'https://uptime-vps.bgxzg.indevs.in/',
       tooltip: 'My production server monitor',
-      statusPageLink: 'https://xxxxxxxxxxio-linuxserver.hf.space/',
-      timeout: 10000,
-    },
-    {
-      id: '抱脸MoonTV',
-      name: '抱脸MoonTV',
-      // `method` should be `TCP_PING` for tcp monitors
-      method: 'GET',
-      // `target` should be `host:port` for tcp monitors
-      target: 'https://hostserv-xxxx.hf.space',
-      tooltip: 'My production server monitor',
-      statusPageLink: 'https://hostserv-xxxx.hf.space/',
-      timeout: 10000,
-    },
-    {
-      id: '抱脸ff',
-      name: '抱脸ff',
-      // `method` should be `TCP_PING` for tcp monitors
-      method: 'GET',
-      // `target` should be `host:port` for tcp monitors
-      target: 'https://xxxxio0-v3n1a0n2.hf.space',
-      tooltip: 'My production server monitor',
-      statusPageLink: 'https://xxxxio0-v3n1a0n2.hf.space',
+      statusPageLink: 'https://uptime-vps.bgxzg.indevs.in/',
       timeout: 10000,
     },
   ],
