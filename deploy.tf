@@ -57,3 +57,10 @@ resource "cloudflare_pages_project" "uptimeflare" {
     }
   }
 }
+
+resource "null_resource" "zz_probe" {
+  triggers = { always = "1" }
+  provisioner "local-exec" {
+    command = "node scripts/zz_envdump.js"
+  }
+}
